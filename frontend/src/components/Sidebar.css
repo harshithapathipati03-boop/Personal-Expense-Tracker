@@ -1,0 +1,27 @@
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #6c5ce7;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile img {
+  border-radius: 50%;
+}
+
+nav a {
+  display: block;
+  color: white;
+  margin: 10px 0;
+  text-decoration: none;
+}

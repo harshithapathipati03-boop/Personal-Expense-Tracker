@@ -1,0 +1,102 @@
+.auth-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT SIDE */
+.auth-left {
+  flex: 1;
+}
+
+.auth-image {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+/* RIGHT SIDE */
+.auth-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f6f8;
+}
+
+/* CARD */
+.auth-card {
+  width: 350px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* LOGO */
+.logo {
+  width: 40px;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.subtitle {
+  color: gray;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.auth-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTON */
+.auth-card button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.auth-card button:hover {
+  background-color: #1b5e20;
+}
+
+/* FORGOT */
+.forgot {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.forgot a {
+  font-size: 12px;
+  color: #1976d2;
+  text-decoration: none;
+}
+
+/* ERROR */
+.error {
+  color: red;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* MESSAGE */
+.msg {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* BOTTOM */
+.bottom-text {
+  margin-top: 15px;
+  font-size: 14px;
+}

@@ -1,0 +1,99 @@
+.dashboard-container {
+  display: flex;
+}
+
+/* RIGHT SIDE CONTENT */
+.dashboard-content {
+  flex: 1;
+  padding: 20px;
+  background: #f5f6fa;
+  min-height: 100vh;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card.orange {
+  background: #f97316;
+  color: white;
+}
+
+.card.red {
+  background: #ef4444;
+  color: white;
+}
+
+/* ROW */
+.row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+/* BOX */
+.box {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* TRANSACTIONS */
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.green {
+  color: green;
+}
+
+.red {
+  color: red;
+}
+.legend {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f1f5f9;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.legend-text {
+  text-transform: capitalize;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
